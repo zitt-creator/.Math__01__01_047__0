@@ -14,6 +14,20 @@ updated.last::0002700120000260./.sulu
 .DEBB{33}.
 .
 /.  /;;;;;  
+#
+##
+##
+#
+#####
+#
+# <img width="2688" height="1512" alt="1000625364" src="https://github.com/user-attachments/assets/3e0b3c28-99e5-47f4-80f2-58dabd01ccbc" />
+#
+#
+##
+##
+#
+#####
+#
 # notes..  . .
 /////    ;;;;;    ..  . .  ///
 copper super coil theory..  . .
